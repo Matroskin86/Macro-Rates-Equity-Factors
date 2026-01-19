@@ -1,0 +1,7 @@
+numpy
+scikit-learn
+yfinance
+reflex
+plotly
+pandas-datareader
+pandas
